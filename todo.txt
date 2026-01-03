@@ -1,0 +1,4 @@
+dotnet new -i CitizenFX.Templates
+dotnet new cfx-resource
+dotnet build
+dotnet publish
