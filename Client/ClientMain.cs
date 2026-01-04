@@ -9,7 +9,7 @@ namespace cstest.Client
     {
         public ClientMain()
         {
-            Debug.WriteLine("Hi from cstest.Client!");
+            Debug.WriteLine($"Hi from cstest.Client!{Guid.NewGuid()} qwerty");
         }
 
         [Tick]
